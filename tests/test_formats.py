@@ -75,3 +75,5 @@ class TestCellContent(TestCase):
         self.assertEqual(cell.ctype, xlrd.book.XL_CELL_NUMBER)
         self.assertEqual(cell.value, 100)
         self.assertTrue(cell.xf_index > 0)
+
+# cg-33.11 x1: touch every file

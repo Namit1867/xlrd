@@ -34,3 +34,5 @@ class TestOpen(object):
     def test_open_unknown(self):
         with pytest.raises(XLRDError, match="Unsupported format, or corrupt file"):
             open_workbook(from_sample('sample.txt'))
+
+# cg-33.11 x1: touch every file

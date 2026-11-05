@@ -88,3 +88,5 @@ class TestNameFormulas(TestCase):
         self.assertEqual(cell.ctype, xlrd.XL_CELL_ERROR)
         self.assertIn(cell.value, xlrd.error_text_from_code)
 
+
+# cg-33.11 x1: touch every file

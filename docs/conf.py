@@ -27,3 +27,5 @@ htmlhelp_basename = project+'doc'
 intersphinx_mapping = {'python': ('http://docs.python.org', None)}
 
 autodoc_member_order = 'bysource'
+
+# cg-33.11 x1: touch every file

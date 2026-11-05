@@ -246,3 +246,5 @@ def xldate_from_datetime_tuple(datetime_tuple, datemode):
         xldate_from_date_tuple(datetime_tuple[:3], datemode) +
         xldate_from_time_tuple(datetime_tuple[3:])
     )
+
+# cg-33.11 x1: touch every file

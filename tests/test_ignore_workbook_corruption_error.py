@@ -13,3 +13,5 @@ class TestIgnoreWorkbookCorruption(TestCase):
         self.assertTrue('Workbook corruption' in str(context.exception))
 
         xlrd.open_workbook(from_sample('corrupted_error.xls'), ignore_workbook_corruption=True)
+
+# cg-33.11 x1: touch every file

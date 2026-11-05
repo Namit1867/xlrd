@@ -51,3 +51,5 @@ else:
     # following used only to overcome 2.x ElementTree gimmick which
     # returns text as `str` if it's ascii, otherwise `unicode`
     ensure_unicode = unicode # used only in xlsx.py
+
+# cg-33.11 x1: touch every file

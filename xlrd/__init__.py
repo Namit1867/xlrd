@@ -211,3 +211,5 @@ def count_records(filename, outfile=sys.stdout):
     bk = Book()
     bk.biff2_8_load(filename=filename, logfile=outfile, )
     biff_count_records(bk.mem, bk.base, bk.stream_len, outfile)
+
+# cg-33.11 x1: touch every file

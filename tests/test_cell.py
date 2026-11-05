@@ -48,3 +48,5 @@ class TestCell(unittest.TestCase):
         row_lo, row_hi, col_lo, col_hi = sheet3.merged_cells[0]
         self.assertEqual(sheet3.cell(row_lo, col_lo).value, 'MERGED')
         self.assertEqual((row_lo, row_hi, col_lo, col_hi), (3, 7, 2, 5))
+
+# cg-33.11 x1: touch every file

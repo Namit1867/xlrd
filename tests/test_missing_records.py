@@ -20,3 +20,5 @@ class TestMissingRecords(TestCase):
     def test_default_window2_options(self):
         self.assertEqual(self.sheet.cached_page_break_preview_mag_factor, 0)
         self.assertEqual(self.sheet.cached_normal_view_mag_factor, 0)
+
+# cg-33.11 x1: touch every file

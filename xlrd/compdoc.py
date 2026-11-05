@@ -483,3 +483,5 @@ def dump_list(alist, stride, f=sys.stdout):
             oldpos = pos
     if oldpos is not None and pos is not None and pos != oldpos:
         _dump_line(pos, equal=1)
+
+# cg-33.11 x1: touch every file

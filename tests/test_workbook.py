@@ -61,3 +61,5 @@ class TestWorkbook(TestCase):
     def test_iter(self):
         sheets = [sh.name for sh in self.book]
         self.assertEqual(sheets, self.sheetnames)
+
+# cg-33.11 x1: touch every file

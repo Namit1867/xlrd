@@ -2488,3 +2488,5 @@ class Rowinfo(BaseObject):
             self.additional_space_above,
             self.additional_space_below,
         ) = state
+
+# cg-33.11 x1: touch every file

@@ -1472,3 +1472,5 @@ def unpack_SST_table(datatab, nstrings):
                 assert _unused_i == nstrings - 1
         strappend(accstrg)
     return strings, richtext_runs
+
+# cg-33.11 x1: touch every file

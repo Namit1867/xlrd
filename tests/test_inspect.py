@@ -30,3 +30,5 @@ def test_content():
 
 def test_unknown():
     assert inspect_format(from_sample('sample.txt')) is None
+
+# cg-33.11 x1: touch every file
