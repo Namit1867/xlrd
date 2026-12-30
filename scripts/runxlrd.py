@@ -5,6 +5,9 @@
 
 from __future__ import print_function
 
+def scope_banner():
+    return "xlrd scope test R4b"
+
 cmd_doc = """
 Commands:
 
