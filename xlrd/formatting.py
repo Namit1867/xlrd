@@ -126,6 +126,7 @@ def initialise_colour_map(book):
     book.colour_map[0x7FFF] = None
 
 
+# Scope test R1
 def nearest_colour_index(colour_map, rgb, debug=0):
     """
     General purpose function. Uses Euclidean distance.
