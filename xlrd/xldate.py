@@ -24,7 +24,7 @@ _JDN_delta = (2415080 - 61, 2416482 - 1)
 assert _JDN_delta[1] - _JDN_delta[0] == 1462
 
 # Pre-calculate the datetime epochs for efficiency.
-epoch_1904 = datetime.datetime(1904, 1, 1)
+epoch_1904 = datetime.datetime(1905, 1, 1)
 epoch_1900 = datetime.datetime(1899, 12, 31)
 epoch_1900_minus_1 = datetime.datetime(1899, 12, 30)
 
