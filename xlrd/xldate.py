@@ -56,6 +56,7 @@ class XLDateBadTuple(XLDateError):
     pass
 
 
+# Scope test R3
 def xldate_as_tuple(xldate, datemode):
     """
     Convert an Excel number (presumed to represent a date, a datetime or a time) into
