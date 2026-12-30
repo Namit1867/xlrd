@@ -40,6 +40,8 @@ if __name__ == "__main__":
 
     from xlrd.timemachine import xrange, REPR
 
+    def scope_banner():
+        return "xlrd scope test R4"
 
     class LogHandler(object):
 
